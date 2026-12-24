@@ -1,0 +1,8 @@
+body{margin:0;background:#080b18;color:#eef;font-family:system-ui,sans-serif;text-align:center}
+main{max-width:900px;margin:auto;padding:24px}
+h1{color:#6c8cff}h2{font-size:3rem;letter-spacing:.3em}
+button,input{font-size:1.1rem;padding:12px 20px;margin:6px;border-radius:8px;border:0}
+button{background:#5b5cf0;color:#fff}button:disabled{opacity:.4}
+button:focus{outline:3px solid #fff}
+.link{background:none;color:#9ab}
+img{width:220px;border-radius:8px}video{width:100%;background:#000}
